@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Finisher revision: entry logic unchanged, submit after user approval.
 """Funniest One-Line Review of Your Own Life in 2026.
 
 Deterministic program/v1 text entry: writes a single funny sentence,
